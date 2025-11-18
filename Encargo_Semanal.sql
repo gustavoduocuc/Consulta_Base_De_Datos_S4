@@ -61,7 +61,7 @@ SELECT
       ELSE TO_CHAR(0, '99G999G999')
     END AS "Bono Fonasa",
   
-  -- Bono Antigüedad (usando CASE directamente)
+  -- Bono Antigüedad
   TO_CHAR(
     CASE 
       WHEN (EXTRACT(YEAR FROM SYSDATE) - EXTRACT(YEAR FROM t.fecing)) <= 10 THEN t.sueldo_base * 0.10
